@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,9,Oskaras Juodis,,,,Oskaras Juodis,Oskaras Juodis,
+2,TOP32,16,1,Mindaugas Jankauskas,17,7,Audrius Kasparas,Mindaugas Jankauskas,Mindaugas Jankauskas,Audrius Kasparas
+3,TOP32,8,26,Edgars Krogeris,,,,Edgars Krogeris,Edgars Krogeris,
+4,TOP32,9,13,Aurimas Vaškelis,,,,Aurimas Vaškelis,Aurimas Vaškelis,
+5,TOP32,4,18,Siim Oskar Hääl,,,,Siim Oskar Hääl,Siim Oskar Hääl,
+6,TOP32,13,17,Karolis Kolosovas,20,19,Andrius Čibirka,Andrius Čibirka,Karolis Kolosovas,Andrius Čibirka
+7,TOP32,5,22,Andrius Vasiliauskas,,,,Andrius Vasiliauskas,Andrius Vasiliauskas,
+8,TOP32,12,21,Paulius Petrauskas,21,4,Deimante Radzeviciute,Paulius Petrauskas,Paulius Petrauskas,Deimante Radzeviciute
+1,TOP16,1,9,Oskaras Juodis,16,1,Mindaugas Jankauskas,Mindaugas Jankauskas,Oskaras Juodis,Mindaugas Jankauskas
+2,TOP16,8,26,Edgars Krogeris,9,13,Aurimas Vaškelis,Edgars Krogeris,Edgars Krogeris,Aurimas Vaškelis
+3,TOP16,4,18,Siim Oskar Hääl,20,19,Andrius Čibirka,Siim Oskar Hääl,Siim Oskar Hääl,Andrius Čibirka
+4,TOP16,5,22,Andrius Vasiliauskas,12,21,Paulius Petrauskas,Andrius Vasiliauskas,Andrius Vasiliauskas,Paulius Petrauskas
+1,TOP8,16,1,Mindaugas Jankauskas,8,26,Edgars Krogeris,Edgars Krogeris,Mindaugas Jankauskas,Edgars Krogeris
+2,TOP8,4,18,Siim Oskar Hääl,5,22,Andrius Vasiliauskas,Siim Oskar Hääl,Siim Oskar Hääl,Andrius Vasiliauskas
+1,TOP4,8,26,Edgars Krogeris,4,18,Siim Oskar Hääl,Siim Oskar Hääl,Edgars Krogeris,Siim Oskar Hääl
+9,TOP32,2,11,Gustas Valainis,,,,Gustas Valainis,Gustas Valainis,
+10,TOP32,15,25,Toms Jankovskis,18,10,Rimvydas Narauskas,Toms Jankovskis,Toms Jankovskis,Rimvydas Narauskas
+11,TOP32,7,2,Arūnas Narmontas,,,,Arūnas Narmontas,Arūnas Narmontas,
+12,TOP32,10,14,Saimonas Čyvas,,,,Saimonas Čyvas,Saimonas Čyvas,
+13,TOP32,3,5,Graig Meriloo,,,,Graig Meriloo,Graig Meriloo,
+14,TOP32,14,24,Salvijus Budrys,19,8,Simas Kvietkauskas,Simas Kvietkauskas,Salvijus Budrys,Simas Kvietkauskas
+15,TOP32,6,23,Mārtiņš Immermanis,,,,Mārtiņš Immermanis,Mārtiņš Immermanis,
+16,TOP32,11,15,Ruudi Lumiste,22,20,Petras Šiaučiūnas,Ruudi Lumiste,Ruudi Lumiste,Petras Šiaučiūnas
+5,TOP16,2,11,Gustas Valainis,15,25,Toms Jankovskis,Toms Jankovskis,Gustas Valainis,Toms Jankovskis
+6,TOP16,7,2,Arūnas Narmontas,10,14,Saimonas Čyvas,Arūnas Narmontas,Arūnas Narmontas,Saimonas Čyvas
+7,TOP16,3,5,Graig Meriloo,19,8,Simas Kvietkauskas,Graig Meriloo,Graig Meriloo,Simas Kvietkauskas
+8,TOP16,6,23,Mārtiņš Immermanis,11,15,Ruudi Lumiste,Ruudi Lumiste,Mārtiņš Immermanis,Ruudi Lumiste
+3,TOP8,15,25,Toms Jankovskis,7,2,Arūnas Narmontas,Arūnas Narmontas,Toms Jankovskis,Arūnas Narmontas
+4,TOP8,3,5,Graig Meriloo,11,15,Ruudi Lumiste,Graig Meriloo,Graig Meriloo,Ruudi Lumiste
+2,TOP4,7,2,Arūnas Narmontas,3,5,Graig Meriloo,Graig Meriloo,Arūnas Narmontas,Graig Meriloo
+1,FINAL,4,18,Siim Oskar Hääl,3,5,Graig Meriloo,Siim Oskar Hääl,Siim Oskar Hääl,Graig Meriloo
+1,THIRD,8,26,Edgars Krogeris,7,2,Arūnas Narmontas,Edgars Krogeris,Edgars Krogeris,Arūnas Narmontas

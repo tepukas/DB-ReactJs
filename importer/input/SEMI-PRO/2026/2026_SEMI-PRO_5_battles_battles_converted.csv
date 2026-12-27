@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,22,Emilis Valeika,,,,Emilis Valeika,Emilis Valeika,
+2,TOP32,16,17,Audrius Kasparas,17,23,Benas Jonutis,Benas Jonutis,Audrius Kasparas,Benas Jonutis
+3,TOP32,8,41,Andrius Mikulskis,25,66,Dovydas Kelmelis,Andrius Mikulskis,Andrius Mikulskis,Dovydas Kelmelis
+4,TOP32,9,44,Nedas Bielevičius,24,45,Vykintas Punys,Nedas Bielevičius,Nedas Bielevičius,Vykintas Punys
+5,TOP32,4,78,Rolands Salters,29,79,Laimonas Laukys,Rolands Salters,Rolands Salters,Laimonas Laukys
+6,TOP32,13,50,Paulius Danilevicius,20,15,Mindaugas Jankauskas,Mindaugas Jankauskas,Paulius Danilevicius,Mindaugas Jankauskas
+7,TOP32,5,21,Raimondas Žemaitaitis,28,67,Paulius Jonytis,Raimondas Žemaitaitis,Raimondas Žemaitaitis,Paulius Jonytis
+8,TOP32,12,7,Aivaras Jakaitis,21,56,Joris Švilpa,Aivaras Jakaitis,Aivaras Jakaitis,Joris Švilpa
+1,TOP16,1,22,Emilis Valeika,17,23,Benas Jonutis,Emilis Valeika,Emilis Valeika,Benas Jonutis
+2,TOP16,8,41,Andrius Mikulskis,9,44,Nedas Bielevičius,Andrius Mikulskis,Andrius Mikulskis,Nedas Bielevičius
+3,TOP16,4,78,Rolands Salters,20,15,Mindaugas Jankauskas,Mindaugas Jankauskas,Rolands Salters,Mindaugas Jankauskas
+4,TOP16,5,21,Raimondas Žemaitaitis,12,7,Aivaras Jakaitis,Raimondas Žemaitaitis,Raimondas Žemaitaitis,Aivaras Jakaitis
+1,TOP8,1,22,Emilis Valeika,8,41,Andrius Mikulskis,Emilis Valeika,Emilis Valeika,Andrius Mikulskis
+2,TOP8,20,15,Mindaugas Jankauskas,5,21,Raimondas Žemaitaitis,Raimondas Žemaitaitis,Mindaugas Jankauskas,Raimondas Žemaitaitis
+1,TOP4,1,22,Emilis Valeika,5,21,Raimondas Žemaitaitis,Raimondas Žemaitaitis,Emilis Valeika,Raimondas Žemaitaitis
+9,TOP32,2,3,Erikas Jurkus,,,,Erikas Jurkus,Erikas Jurkus,
+10,TOP32,15,30,Jonas Venskauskas,18,10,Tomas Malkauskas,Tomas Malkauskas,Jonas Venskauskas,Tomas Malkauskas
+11,TOP32,7,18,Edvinas Labutis,26,20,Vitalijus Laurinavičius,Edvinas Labutis,Edvinas Labutis,Vitalijus Laurinavičius
+12,TOP32,10,13,Rapolas Čirba,23,8,Domantas Činskis,Domantas Činskis,Rapolas Čirba,Domantas Činskis
+13,TOP32,3,33,Deimantė Radzevičiūtė,30,4,Mantas Augustinas,Deimantė Radzevičiūtė,Deimantė Radzevičiūtė,Mantas Augustinas
+14,TOP32,14,69,Dovydas Žvinakevičius,19,12,Jevgenij Melichov,Jevgenij Melichov,Dovydas Žvinakevičius,Jevgenij Melichov
+15,TOP32,6,1,Elvinas Stulpinas,27,28,Mantas Antanavicius,Elvinas Stulpinas,Elvinas Stulpinas,Mantas Antanavicius
+16,TOP32,11,2,Tautvydas Milys,22,80,Rasmuntas Antanavicius,Tautvydas Milys,Tautvydas Milys,Rasmuntas Antanavicius
+5,TOP16,2,3,Erikas Jurkus,18,10,Tomas Malkauskas,Erikas Jurkus,Erikas Jurkus,Tomas Malkauskas
+6,TOP16,7,18,Edvinas Labutis,23,8,Domantas Činskis,Domantas Činskis,Edvinas Labutis,Domantas Činskis
+7,TOP16,3,33,Deimantė Radzevičiūtė,19,12,Jevgenij Melichov,Jevgenij Melichov,Deimantė Radzevičiūtė,Jevgenij Melichov
+8,TOP16,6,1,Elvinas Stulpinas,11,2,Tautvydas Milys,Elvinas Stulpinas,Elvinas Stulpinas,Tautvydas Milys
+3,TOP8,2,3,Erikas Jurkus,23,8,Domantas Činskis,Erikas Jurkus,Erikas Jurkus,Domantas Činskis
+4,TOP8,19,12,Jevgenij Melichov,6,1,Elvinas Stulpinas,Elvinas Stulpinas,Jevgenij Melichov,Elvinas Stulpinas
+2,TOP4,2,3,Erikas Jurkus,6,1,Elvinas Stulpinas,Erikas Jurkus,Erikas Jurkus,Elvinas Stulpinas
+1,FINAL,5,21,Raimondas Žemaitaitis,2,3,Erikas Jurkus,Erikas Jurkus,Raimondas Žemaitaitis,Erikas Jurkus
+1,THIRD,1,22,Emilis Valeika,6,1,Elvinas Stulpinas,Elvinas Stulpinas,Emilis Valeika,Elvinas Stulpinas

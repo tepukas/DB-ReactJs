@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,77,Audrius Kasparas,32,6,Mantas Sutula,Audrius Kasparas,Audrius Kasparas,Mantas Sutula
+2,TOP32,16,45,Vykintas Punys,17,65,Tautvydas Milys,Vykintas Punys,Vykintas Punys,Tautvydas Milys
+3,TOP32,8,13,Deimante Radzeviciute,25,25,Ignas Urbanovičius,Deimante Radzeviciute,Deimante Radzeviciute,Ignas Urbanovičius
+4,TOP32,9,50,Paulius Danilevicius,24,10,Tomas Malkauskas,Paulius Danilevicius,Paulius Danilevicius,Tomas Malkauskas
+5,TOP32,4,40,Nedas Bielevičius,29,55,Mindaugas Naujalis,Nedas Bielevičius,Nedas Bielevičius,Mindaugas Naujalis
+6,TOP32,13,35,Lukas Kundrotas,20,7,Rapolas Čirba,Lukas Kundrotas,Lukas Kundrotas,Rapolas Čirba
+7,TOP32,5,3,Erikas Jurkus,28,67,Raimondas Žemaitaitis,Erikas Jurkus,Erikas Jurkus,Raimondas Žemaitaitis
+8,TOP32,12,1,Emilis Valeika,21,18,Domantas Činskis,Domantas Činskis,Emilis Valeika,Domantas Činskis
+1,TOP16,1,77,Audrius Kasparas,16,45,Vykintas Punys,Audrius Kasparas,Audrius Kasparas,Vykintas Punys
+2,TOP16,8,13,Deimante Radzeviciute,9,50,Paulius Danilevicius,Paulius Danilevicius,Deimante Radzeviciute,Paulius Danilevicius
+3,TOP16,4,40,Nedas Bielevičius,13,35,Lukas Kundrotas,Nedas Bielevičius,Nedas Bielevičius,Lukas Kundrotas
+4,TOP16,5,3,Erikas Jurkus,21,18,Domantas Činskis,Erikas Jurkus,Erikas Jurkus,Domantas Činskis
+1,TOP8,1,77,Audrius Kasparas,9,50,Paulius Danilevicius,Paulius Danilevicius,Audrius Kasparas,Paulius Danilevicius
+2,TOP8,4,40,Nedas Bielevičius,5,3,Erikas Jurkus,Nedas Bielevičius,Nedas Bielevičius,Erikas Jurkus
+1,TOP4,9,50,Paulius Danilevicius,4,40,Nedas Bielevičius,Nedas Bielevičius,Paulius Danilevicius,Nedas Bielevičius
+9,TOP32,2,14,Elvinas Jaruševičius,31,69,Dovydas Zdarovinis Žvinakevičius,Dovydas Zdarovinis Žvinakevičius,Elvinas Jaruševičius,Dovydas Zdarovinis Žvinakevičius
+10,TOP32,15,12,Paulius Bernikas,18,15,Andrius Mikulskis,Andrius Mikulskis,Paulius Bernikas,Andrius Mikulskis
+11,TOP32,7,8,Vitalijus Laurinavičius,26,20,Mantas Augustinas,Mantas Augustinas,Vitalijus Laurinavičius,Mantas Augustinas
+12,TOP32,10,46,Edvinas Balčiūnas,23,75,Rasmuntas Antanavicius,Rasmuntas Antanavicius,Edvinas Balčiūnas,Rasmuntas Antanavicius
+13,TOP32,3,28,Gustas Valainis,30,60,Gustas Tamošiūnas,Gustas Valainis,Gustas Valainis,Gustas Tamošiūnas
+14,TOP32,14,4,Kasparas Mikenas,19,16,Jevgenij Melichov,Kasparas Mikenas,Kasparas Mikenas,Jevgenij Melichov
+15,TOP32,6,11,Vygantas Rimkus,27,17,Mindaugas Jankauskas,Vygantas Rimkus,Vygantas Rimkus,Mindaugas Jankauskas
+16,TOP32,11,30,Jonas Venskauskas,22,66,Arnas Šiugždinis,Jonas Venskauskas,Jonas Venskauskas,Arnas Šiugždinis
+5,TOP16,31,69,Dovydas Zdarovinis Žvinakevičius,18,15,Andrius Mikulskis,Dovydas Zdarovinis Žvinakevičius,Dovydas Zdarovinis Žvinakevičius,Andrius Mikulskis
+6,TOP16,26,20,Mantas Augustinas,23,75,Rasmuntas Antanavicius,Rasmuntas Antanavicius,Mantas Augustinas,Rasmuntas Antanavicius
+7,TOP16,3,28,Gustas Valainis,14,4,Kasparas Mikenas,Gustas Valainis,Gustas Valainis,Kasparas Mikenas
+8,TOP16,6,11,Vygantas Rimkus,11,30,Jonas Venskauskas,Jonas Venskauskas,Vygantas Rimkus,Jonas Venskauskas
+3,TOP8,31,69,Dovydas Zdarovinis Žvinakevičius,23,75,Rasmuntas Antanavicius,Dovydas Zdarovinis Žvinakevičius,Dovydas Zdarovinis Žvinakevičius,Rasmuntas Antanavicius
+4,TOP8,3,28,Gustas Valainis,11,30,Jonas Venskauskas,Jonas Venskauskas,Gustas Valainis,Jonas Venskauskas
+2,TOP4,31,69,Dovydas Zdarovinis Žvinakevičius,11,30,Jonas Venskauskas,Jonas Venskauskas,Dovydas Zdarovinis Žvinakevičius,Jonas Venskauskas
+1,FINAL,4,40,Nedas Bielevičius,11,30,Jonas Venskauskas,Nedas Bielevičius,Nedas Bielevičius,Jonas Venskauskas
+1,THIRD,9,50,Paulius Danilevicius,31,69,Dovydas Zdarovinis Žvinakevičius,Paulius Danilevicius,Paulius Danilevicius,Dovydas Zdarovinis Žvinakevičius

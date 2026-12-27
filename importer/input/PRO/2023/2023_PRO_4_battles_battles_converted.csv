@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,8,Janis Jurka,,,,Janis Jurka,Janis Jurka,
+2,TOP32,16,18,Tomas Malkauskas,17,22,Egidijus Didžiulis,Egidijus Didžiulis,Tomas Malkauskas,Egidijus Didžiulis
+3,TOP32,8,1,Toms Jankovskis,,,,Toms Jankovskis,Toms Jankovskis,
+4,TOP32,9,2,Raman Kandratsenka,,,,Raman Kandratsenka,Raman Kandratsenka,
+5,TOP32,4,9,Simas Kvietkauskas,,,,Simas Kvietkauskas,Simas Kvietkauskas,
+6,TOP32,13,3,Igor Martynov,,,,Igor Martynov,Igor Martynov,
+7,TOP32,5,17,Andrius Vasiliauskas,,,,Andrius Vasiliauskas,Andrius Vasiliauskas,
+8,TOP32,12,10,Raivis Alksars,,,,Raivis Alksars,Raivis Alksars,
+1,TOP16,1,8,Janis Jurka,17,22,Egidijus Didžiulis,Janis Jurka,Janis Jurka,Egidijus Didžiulis
+2,TOP16,8,1,Toms Jankovskis,9,2,Raman Kandratsenka,Raman Kandratsenka,Toms Jankovskis,Raman Kandratsenka
+3,TOP16,4,9,Simas Kvietkauskas,13,3,Igor Martynov,Simas Kvietkauskas,Simas Kvietkauskas,Igor Martynov
+4,TOP16,5,17,Andrius Vasiliauskas,12,10,Raivis Alksars,Andrius Vasiliauskas,Andrius Vasiliauskas,Raivis Alksars
+1,TOP8,1,8,Janis Jurka,9,2,Raman Kandratsenka,Janis Jurka,Janis Jurka,Raman Kandratsenka
+2,TOP8,4,9,Simas Kvietkauskas,5,17,Andrius Vasiliauskas,Simas Kvietkauskas,Simas Kvietkauskas,Andrius Vasiliauskas
+1,TOP4,1,8,Janis Jurka,4,9,Simas Kvietkauskas,Janis Jurka,Janis Jurka,Simas Kvietkauskas
+9,TOP32,2,12,Nikolass Bertans,,,,Nikolass Bertans,Nikolass Bertans,
+10,TOP32,15,4,Linas Klevinskas,18,15,Kęstutis Telmentas,Linas Klevinskas,Linas Klevinskas,Kęstutis Telmentas
+11,TOP32,7,5,Aurimas Vaškelis,,,,Aurimas Vaškelis,Aurimas Vaškelis,
+12,TOP32,10,16,Donatas Macpreikšas,,,,Donatas Macpreikšas,Donatas Macpreikšas,
+13,TOP32,3,6,Edvards Zodzins,,,,Edvards Zodzins,Edvards Zodzins,
+14,TOP32,14,7,Roberts Barins,,,,Roberts Barins,Roberts Barins,
+15,TOP32,6,13,Edgar Krogeris,,,,Edgar Krogeris,Edgar Krogeris,
+16,TOP32,11,14,Valdas Vindžigelskis,,,,Valdas Vindžigelskis,Valdas Vindžigelskis,
+5,TOP16,2,12,Nikolass Bertans,15,4,Linas Klevinskas,Nikolass Bertans,Nikolass Bertans,Linas Klevinskas
+6,TOP16,7,5,Aurimas Vaškelis,10,16,Donatas Macpreikšas,Aurimas Vaškelis,Aurimas Vaškelis,Donatas Macpreikšas
+7,TOP16,3,6,Edvards Zodzins,14,7,Roberts Barins,Edvards Zodzins,Edvards Zodzins,Roberts Barins
+8,TOP16,6,13,Edgar Krogeris,11,14,Valdas Vindžigelskis,Edgar Krogeris,Edgar Krogeris,Valdas Vindžigelskis
+3,TOP8,2,12,Nikolass Bertans,7,5,Aurimas Vaškelis,Nikolass Bertans,Nikolass Bertans,Aurimas Vaškelis
+4,TOP8,3,6,Edvards Zodzins,6,13,Edgar Krogeris,Edgar Krogeris,Edvards Zodzins,Edgar Krogeris
+2,TOP4,2,12,Nikolass Bertans,6,13,Edgar Krogeris,Nikolass Bertans,Nikolass Bertans,Edgar Krogeris
+1,FINAL,1,8,Janis Jurka,2,12,Nikolass Bertans,Janis Jurka,Janis Jurka,Nikolass Bertans
+1,THIRD,4,9,Simas Kvietkauskas,6,13,Edgar Krogeris,Edgar Krogeris,Simas Kvietkauskas,Edgar Krogeris

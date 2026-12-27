@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,35,Elvinas Stulpinas,32,12,Justas Paulaitis,Elvinas Stulpinas,Elvinas Stulpinas,Justas Paulaitis
+2,TOP32,16,9,Tomas Grybas,17,16,Lukas Nenartavičius,Tomas Grybas,Tomas Grybas,Lukas Nenartavičius
+3,TOP32,8,18,Jevgenij Melichov,25,33,Dovydas Kelmelis,Jevgenij Melichov,Jevgenij Melichov,Dovydas Kelmelis
+4,TOP32,9,46,Kristupas Pakienas,24,3,Paulius Danilevicius,Kristupas Pakienas,Kristupas Pakienas,Paulius Danilevicius
+5,TOP32,4,20,Arūnas Petkus,29,2,Rapolas Čirba,Arūnas Petkus,Arūnas Petkus,Rapolas Čirba
+6,TOP32,13,45,Airidas Sadauskas,20,51,Tautvydas Milys,Airidas Sadauskas,Airidas Sadauskas,Tautvydas Milys
+7,TOP32,5,38,Kasparas Mikenas,28,15,Vilius Prižgintas,Kasparas Mikenas,Kasparas Mikenas,Vilius Prižgintas
+8,TOP32,12,49,Aivaras Jonikavičius,21,52,Mantas Antanavicius,Aivaras Jonikavičius,Aivaras Jonikavičius,Mantas Antanavicius
+1,TOP16,1,35,Elvinas Stulpinas,16,9,Tomas Grybas,Elvinas Stulpinas,Elvinas Stulpinas,Tomas Grybas
+2,TOP16,8,18,Jevgenij Melichov,9,46,Kristupas Pakienas,Jevgenij Melichov,Jevgenij Melichov,Kristupas Pakienas
+3,TOP16,4,20,Arūnas Petkus,13,45,Airidas Sadauskas,Arūnas Petkus,Arūnas Petkus,Airidas Sadauskas
+4,TOP16,5,38,Kasparas Mikenas,12,49,Aivaras Jonikavičius,Kasparas Mikenas,Kasparas Mikenas,Aivaras Jonikavičius
+1,TOP8,1,35,Elvinas Stulpinas,8,18,Jevgenij Melichov,Jevgenij Melichov,Elvinas Stulpinas,Jevgenij Melichov
+2,TOP8,4,20,Arūnas Petkus,5,38,Kasparas Mikenas,Arūnas Petkus,Arūnas Petkus,Kasparas Mikenas
+1,TOP4,8,18,Jevgenij Melichov,4,20,Arūnas Petkus,Arūnas Petkus,Jevgenij Melichov,Arūnas Petkus
+9,TOP32,2,31,Vitalijus Laurinavičius,31,7,Vaidas Šipaila,Vitalijus Laurinavičius,Vitalijus Laurinavičius,Vaidas Šipaila
+10,TOP32,15,44,Edvinas Andriukevičius,18,47,Lukas Kundrotas,Edvinas Andriukevičius,Edvinas Andriukevičius,Lukas Kundrotas
+11,TOP32,7,5,Karolis Bašinskas,26,1,Benas Jonutis,Karolis Bašinskas,Karolis Bašinskas,Benas Jonutis
+12,TOP32,10,53,Lukas Šakalys,23,21,Danielius Šidlauskas,Lukas Šakalys,Lukas Šakalys,Danielius Šidlauskas
+13,TOP32,3,56,Raimondas Žemaitaitis,30,48,Vytautas Šimėnas,Vytautas Šimėnas,Raimondas Žemaitaitis,Vytautas Šimėnas
+14,TOP32,14,55,Deividas Šimkunas,19,42,Rolandas Misauskas,Rolandas Misauskas,Deividas Šimkunas,Rolandas Misauskas
+15,TOP32,6,36,Rasmuntas Antanavicius,27,14,Grejus Joris Bugenis,Rasmuntas Antanavicius,Rasmuntas Antanavicius,Grejus Joris Bugenis
+16,TOP32,11,43,Dovydas Žvinakevičius,22,30,Mindaugas Jurkus,Dovydas Žvinakevičius,Dovydas Žvinakevičius,Mindaugas Jurkus
+5,TOP16,2,31,Vitalijus Laurinavičius,15,44,Edvinas Andriukevičius,Edvinas Andriukevičius,Vitalijus Laurinavičius,Edvinas Andriukevičius
+6,TOP16,7,5,Karolis Bašinskas,10,53,Lukas Šakalys,Lukas Šakalys,Karolis Bašinskas,Lukas Šakalys
+7,TOP16,30,48,Vytautas Šimėnas,19,42,Rolandas Misauskas,Vytautas Šimėnas,Vytautas Šimėnas,Rolandas Misauskas
+8,TOP16,6,36,Rasmuntas Antanavicius,11,43,Dovydas Žvinakevičius,Rasmuntas Antanavicius,Rasmuntas Antanavicius,Dovydas Žvinakevičius
+3,TOP8,15,44,Edvinas Andriukevičius,10,53,Lukas Šakalys,Lukas Šakalys,Edvinas Andriukevičius,Lukas Šakalys
+4,TOP8,30,48,Vytautas Šimėnas,6,36,Rasmuntas Antanavicius,Rasmuntas Antanavicius,Vytautas Šimėnas,Rasmuntas Antanavicius
+2,TOP4,10,53,Lukas Šakalys,6,36,Rasmuntas Antanavicius,Lukas Šakalys,Lukas Šakalys,Rasmuntas Antanavicius
+1,FINAL,4,20,Arūnas Petkus,10,53,Lukas Šakalys,,Arūnas Petkus,Lukas Šakalys
+1,THIRD,8,18,Jevgenij Melichov,6,36,Rasmuntas Antanavicius,Jevgenij Melichov,Jevgenij Melichov,Rasmuntas Antanavicius

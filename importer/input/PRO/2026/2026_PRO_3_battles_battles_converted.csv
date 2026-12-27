@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,EE55,Siim Oskar Hääl,,,,Siim Oskar Hääl,Siim Oskar Hääl,
+2,TOP32,16,EE88,Saimon Köst,17,EE30,Ao Vaida,Saimon Köst,Saimon Köst,Ao Vaida
+3,TOP32,8,LT101,Gustas Valainis,,,,Gustas Valainis,Gustas Valainis,
+4,TOP32,9,LV33,Voldemars Silins,,,,Voldemars Silins,Voldemars Silins,
+5,TOP32,4,IL599,Eva Nox,,,,,Eva Nox,
+6,TOP32,13,SE366,Fredrik Westring,20,FI277,Kristian Vadi,Fredrik Westring,Fredrik Westring,Kristian Vadi
+7,TOP32,5,LT13,Oskaras Juodis,,,,Oskaras Juodis,Oskaras Juodis,
+8,TOP32,12,LV16,Alvis Ledskalniņš,21,EE120,Michael Reiljan,Alvis Ledskalniņš,Alvis Ledskalniņš,Michael Reiljan
+1,TOP16,1,EE55,Siim Oskar Hääl,16,EE88,Saimon Köst,Siim Oskar Hääl,Siim Oskar Hääl,Saimon Köst
+2,TOP16,8,LT101,Gustas Valainis,9,LV33,Voldemars Silins,Gustas Valainis,Gustas Valainis,Voldemars Silins
+3,TOP16,13,SE366,Fredrik Westring,,,,Fredrik Westring,Fredrik Westring,
+4,TOP16,5,LT13,Oskaras Juodis,12,LV16,Alvis Ledskalniņš,Oskaras Juodis,Oskaras Juodis,Alvis Ledskalniņš
+1,TOP8,1,EE55,Siim Oskar Hääl,8,LT101,Gustas Valainis,Siim Oskar Hääl,Siim Oskar Hääl,Gustas Valainis
+2,TOP8,13,SE366,Fredrik Westring,5,LT13,Oskaras Juodis,Fredrik Westring,Fredrik Westring,Oskaras Juodis
+1,TOP4,1,EE55,Siim Oskar Hääl,13,SE366,Fredrik Westring,Siim Oskar Hääl,Siim Oskar Hääl,Fredrik Westring
+9,TOP32,2,LV27,Daniels Baumanis,,,,Daniels Baumanis,Daniels Baumanis,
+10,TOP32,15,LT11,Donatas Macpreikšas,18,LT35,Salvijus Budrys,Donatas Macpreikšas,Donatas Macpreikšas,Salvijus Budrys
+11,TOP32,7,LV48,Mārtiņš Immermanis,,,,Mārtiņš Immermanis,Mārtiņš Immermanis,
+12,TOP32,10,LV13,Edgars Kroģeris,23,LT10,Sandra Janušauskaitė,Edgars Kroģeris,Edgars Kroģeris,Sandra Janušauskaitė
+13,TOP32,3,LT321,Andrius Vasiliauskas,,,,Andrius Vasiliauskas,Andrius Vasiliauskas,
+14,TOP32,14,EE96,Kristjan Salmre,19,EE35,Karel Piiroja,Kristjan Salmre,Kristjan Salmre,Karel Piiroja
+15,TOP32,6,EE28,Graig Meriloo,,,,Graig Meriloo,Graig Meriloo,
+16,TOP32,11,LV85,Rolands Bērziņš,22,LV03,Aleksandrs Vlasovs,Rolands Bērziņš,Rolands Bērziņš,Aleksandrs Vlasovs
+5,TOP16,2,LV27,Daniels Baumanis,15,LT11,Donatas Macpreikšas,Daniels Baumanis,Daniels Baumanis,Donatas Macpreikšas
+6,TOP16,7,LV48,Mārtiņš Immermanis,10,LV13,Edgars Kroģeris,Edgars Kroģeris,Mārtiņš Immermanis,Edgars Kroģeris
+7,TOP16,3,LT321,Andrius Vasiliauskas,14,EE96,Kristjan Salmre,Andrius Vasiliauskas,Andrius Vasiliauskas,Kristjan Salmre
+8,TOP16,6,EE28,Graig Meriloo,11,LV85,Rolands Bērziņš,Graig Meriloo,Graig Meriloo,Rolands Bērziņš
+3,TOP8,2,LV27,Daniels Baumanis,10,LV13,Edgars Kroģeris,Daniels Baumanis,Daniels Baumanis,Edgars Kroģeris
+4,TOP8,3,LT321,Andrius Vasiliauskas,6,EE28,Graig Meriloo,Andrius Vasiliauskas,Andrius Vasiliauskas,Graig Meriloo
+2,TOP4,2,LV27,Daniels Baumanis,3,LT321,Andrius Vasiliauskas,Daniels Baumanis,Daniels Baumanis,Andrius Vasiliauskas
+1,FINAL,1,EE55,Siim Oskar Hääl,2,LV27,Daniels Baumanis,Daniels Baumanis,Siim Oskar Hääl,Daniels Baumanis
+1,THIRD,13,SE366,Fredrik Westring,3,LT321,Andrius Vasiliauskas,Andrius Vasiliauskas,Fredrik Westring,Andrius Vasiliauskas

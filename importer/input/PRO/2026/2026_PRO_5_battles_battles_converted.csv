@@ -1,0 +1,29 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,33,Aurimas Vaškelis,,,,Aurimas Vaškelis,Aurimas Vaškelis,
+2,TOP32,16,35,Edgars Krogeris,17,37,Siim Oskar Hääl,Edgars Krogeris,Edgars Krogeris,Siim Oskar Hääl
+3,TOP32,8,6,Juha Pöytälaakso,25,18,Audrius Kasparas,Juha Pöytälaakso,Juha Pöytälaakso,Audrius Kasparas
+4,TOP32,9,3,Emilis Valeika,24,2,Saimonas Čyvas,Emilis Valeika,Emilis Valeika,Saimonas Čyvas
+5,TOP32,4,23,Benediktas Čirba,29,4,Simonas Ivanovas,Benediktas Čirba,Benediktas Čirba,Simonas Ivanovas
+6,TOP32,13,30,Laurynas Jurčiukonis,20,13,Paulius Petrauskas,Laurynas Jurčiukonis,Laurynas Jurčiukonis,Paulius Petrauskas
+7,TOP32,5,21,Andrius Vasiliauskas,28,15,Augustinas Jankevičius,Augustinas Jankevičius,Andrius Vasiliauskas,Augustinas Jankevičius
+8,TOP32,12,14,Daniels Baumanis,21,31,Linas Klevinskas,Daniels Baumanis,Daniels Baumanis,Linas Klevinskas
+1,TOP16,1,33,Aurimas Vaškelis,16,35,Edgars Krogeris,Edgars Krogeris,Aurimas Vaškelis,Edgars Krogeris
+2,TOP16,8,6,Juha Pöytälaakso,9,3,Emilis Valeika,Juha Pöytälaakso,Juha Pöytälaakso,Emilis Valeika
+3,TOP16,4,23,Benediktas Čirba,13,30,Laurynas Jurčiukonis,Benediktas Čirba,Benediktas Čirba,Laurynas Jurčiukonis
+4,TOP16,28,15,Augustinas Jankevičius,12,14,Daniels Baumanis,Daniels Baumanis,Augustinas Jankevičius,Daniels Baumanis
+1,TOP8,16,35,Edgars Krogeris,8,6,Juha Pöytälaakso,,Edgars Krogeris,Juha Pöytälaakso
+2,TOP8,4,23,Benediktas Čirba,12,14,Daniels Baumanis,,Benediktas Čirba,Daniels Baumanis
+9,TOP32,2,12,Gustas Valainis,,,,Gustas Valainis,Gustas Valainis,
+10,TOP32,15,28,Sandra Janušauskaitė,18,26,Oskaras Juodis,Sandra Janušauskaitė,Sandra Janušauskaitė,Oskaras Juodis
+11,TOP32,7,10,Salvijus Budrys,26,16,Paulius Bernikas,Salvijus Budrys,Salvijus Budrys,Paulius Bernikas
+12,TOP32,10,22,Arūnas Narmontas,23,11,Donatas Macpreikšas,Donatas Macpreikšas,Arūnas Narmontas,Donatas Macpreikšas
+13,TOP32,3,9,Mārtiņš Immermanis,,,,Mārtiņš Immermanis,Mārtiņš Immermanis,
+14,TOP32,14,24,Andrius Čibirka,19,32,Deimantė Radzevičiūtė,Deimantė Radzevičiūtė,Andrius Čibirka,Deimantė Radzevičiūtė
+15,TOP32,6,19,Gediminas Levickas,27,27,Raimondas Žemaitaitis,Gediminas Levickas,Gediminas Levickas,Raimondas Žemaitaitis
+16,TOP32,11,8,Graig Meriloo,22,1,Karolis Kolosovas,Graig Meriloo,Graig Meriloo,Karolis Kolosovas
+5,TOP16,2,12,Gustas Valainis,15,28,Sandra Janušauskaitė,Gustas Valainis,Gustas Valainis,Sandra Janušauskaitė
+6,TOP16,7,10,Salvijus Budrys,23,11,Donatas Macpreikšas,Salvijus Budrys,Salvijus Budrys,Donatas Macpreikšas
+7,TOP16,3,9,Mārtiņš Immermanis,19,32,Deimantė Radzevičiūtė,Mārtiņš Immermanis,Mārtiņš Immermanis,Deimantė Radzevičiūtė
+8,TOP16,6,19,Gediminas Levickas,11,8,Graig Meriloo,Gediminas Levickas,Gediminas Levickas,Graig Meriloo
+3,TOP8,2,12,Gustas Valainis,7,10,Salvijus Budrys,,Gustas Valainis,Salvijus Budrys
+4,TOP8,3,9,Mārtiņš Immermanis,6,19,Gediminas Levickas,,Mārtiņš Immermanis,Gediminas Levickas

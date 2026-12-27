@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,EE55,Siim Oskar Hääl,32,LT07,Aurimas Janeika,Siim Oskar Hääl,Siim Oskar Hääl,Aurimas Janeika
+2,TOP32,16,LT13,Oskaras Juodis,17,LV33,Toms Jankovskis,Toms Jankovskis,Oskaras Juodis,Toms Jankovskis
+3,TOP32,8,LV85,Rolands Bērziņš,25,LT09,Norbertas Daunoravičius,Rolands Bērziņš,Rolands Bērziņš,Norbertas Daunoravičius
+4,TOP32,9,LT100,Kestutis Kelpsa,24,LT535,Tomas Malkauskas,Kestutis Kelpsa,Kestutis Kelpsa,Tomas Malkauskas
+5,TOP32,4,LT12,Simas Kvietkauskas,29,LT10,Sandra Janušauskaitė,Sandra Janušauskaitė,Simas Kvietkauskas,Sandra Janušauskaitė
+6,TOP32,13,LT06,Valdas Vindžigelskis,20,LT33,Simonas Ivanovas,Valdas Vindžigelskis,Valdas Vindžigelskis,Simonas Ivanovas
+7,TOP32,5,LT92,Silvestras Bieliauskas,28,SE36,Fredrik Westring,Silvestras Bieliauskas,Silvestras Bieliauskas,Fredrik Westring
+8,TOP32,12,EE35,Karel Piiroja,21,EE29,Birger Kiirend,Birger Kiirend,Karel Piiroja,Birger Kiirend
+1,TOP16,1,EE55,Siim Oskar Hääl,17,LV33,Toms Jankovskis,Toms Jankovskis,Siim Oskar Hääl,Toms Jankovskis
+2,TOP16,8,LV85,Rolands Bērziņš,9,LT100,Kestutis Kelpsa,Kestutis Kelpsa,Rolands Bērziņš,Kestutis Kelpsa
+3,TOP16,29,LT10,Sandra Janušauskaitė,13,LT06,Valdas Vindžigelskis,Valdas Vindžigelskis,Sandra Janušauskaitė,Valdas Vindžigelskis
+4,TOP16,5,LT92,Silvestras Bieliauskas,21,EE29,Birger Kiirend,Silvestras Bieliauskas,Silvestras Bieliauskas,Birger Kiirend
+1,TOP8,17,LV33,Toms Jankovskis,9,LT100,Kestutis Kelpsa,Kestutis Kelpsa,Toms Jankovskis,Kestutis Kelpsa
+2,TOP8,13,LT06,Valdas Vindžigelskis,5,LT92,Silvestras Bieliauskas,Valdas Vindžigelskis,Valdas Vindžigelskis,Silvestras Bieliauskas
+1,TOP4,9,LT100,Kestutis Kelpsa,13,LT06,Valdas Vindžigelskis,Kestutis Kelpsa,Kestutis Kelpsa,Valdas Vindžigelskis
+9,TOP32,2,LT03,Gediminas Levickas,31,LT22,Egidijus Didžiulis,Egidijus Didžiulis,Gediminas Levickas,Egidijus Didžiulis
+10,TOP32,15,LT32,Paulius Petrauskas,18,EE17,Jako Pino,Paulius Petrauskas,Paulius Petrauskas,Jako Pino
+11,TOP32,7,LT11,Donatas Macpreikšas,26,EE30,Ao Vaida,Donatas Macpreikšas,Donatas Macpreikšas,Ao Vaida
+12,TOP32,10,LT533,Aurimas Vaškelis,23,LV37,Jānis Bērziņš,Aurimas Vaškelis,Aurimas Vaškelis,Jānis Bērziņš
+13,TOP32,3,EE28,Graig Meriloo,30,EE120,Michael Reiljan,Michael Reiljan,Graig Meriloo,Michael Reiljan
+14,TOP32,14,EE11,Ragnar Viinapuu,19,LV18,Kristiāns Burkovs,Kristiāns Burkovs,Ragnar Viinapuu,Kristiāns Burkovs
+15,TOP32,6,LV13,Edgars Kroģeris,27,LT130,Rasmuntas Antanavicius,Edgars Kroģeris,Edgars Kroģeris,Rasmuntas Antanavicius
+16,TOP32,11,LT44,Aleksandras Ivanovas,22,LT35,Salvijus Budrys,Aleksandras Ivanovas,Aleksandras Ivanovas,Salvijus Budrys
+5,TOP16,31,LT22,Egidijus Didžiulis,15,LT32,Paulius Petrauskas,Egidijus Didžiulis,Egidijus Didžiulis,Paulius Petrauskas
+6,TOP16,7,LT11,Donatas Macpreikšas,10,LT533,Aurimas Vaškelis,Donatas Macpreikšas,Donatas Macpreikšas,Aurimas Vaškelis
+7,TOP16,30,EE120,Michael Reiljan,19,LV18,Kristiāns Burkovs,Kristiāns Burkovs,Michael Reiljan,Kristiāns Burkovs
+8,TOP16,6,LV13,Edgars Kroģeris,11,LT44,Aleksandras Ivanovas,Edgars Kroģeris,Edgars Kroģeris,Aleksandras Ivanovas
+3,TOP8,31,LT22,Egidijus Didžiulis,7,LT11,Donatas Macpreikšas,Donatas Macpreikšas,Egidijus Didžiulis,Donatas Macpreikšas
+4,TOP8,19,LV18,Kristiāns Burkovs,6,LV13,Edgars Kroģeris,Edgars Kroģeris,Kristiāns Burkovs,Edgars Kroģeris
+2,TOP4,7,LT11,Donatas Macpreikšas,6,LV13,Edgars Kroģeris,Edgars Kroģeris,Donatas Macpreikšas,Edgars Kroģeris
+1,FINAL,9,LT100,Kestutis Kelpsa,6,LV13,Edgars Kroģeris,Edgars Kroģeris,Kestutis Kelpsa,Edgars Kroģeris
+1,THIRD,13,LT06,Valdas Vindžigelskis,7,LT11,Donatas Macpreikšas,Donatas Macpreikšas,Valdas Vindžigelskis,Donatas Macpreikšas

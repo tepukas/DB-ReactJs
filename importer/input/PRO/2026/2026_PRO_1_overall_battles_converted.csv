@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,LV48,Mārtiņš Immermanis,,,,Mārtiņš Immermanis,Mārtiņš Immermanis,
+2,TOP32,16,EE96,Kristjan Salmre,17,EE30,Ao Vaida,Ao Vaida,Kristjan Salmre,Ao Vaida
+3,TOP32,8,LV33,Voldemars Silins,25,LT114,Linas Klevinskas,Voldemars Silins,Voldemars Silins,Linas Klevinskas
+4,TOP32,9,LT422,Arunas Narmontas,24,LT11,Donatas Macpreikšas,Arunas Narmontas,Arunas Narmontas,Donatas Macpreikšas
+5,TOP32,4,LT123,Andrius Vasiliauskas,29,EE66,Ken Olbrei,Andrius Vasiliauskas,Andrius Vasiliauskas,Ken Olbrei
+6,TOP32,13,LV13,Edgars Krogeris,20,LV21,Toms Jankovskis,Edgars Krogeris,Edgars Krogeris,Toms Jankovskis
+7,TOP32,5,LT101,Gustas Valainis,28,LT22,Egidijus Didžiulis,Gustas Valainis,Gustas Valainis,Egidijus Didžiulis
+8,TOP32,12,EE62,Ruudi Lumiste,21,LT35,Salvijus Budrys,Salvijus Budrys,Ruudi Lumiste,Salvijus Budrys
+1,TOP16,1,LV48,Mārtiņš Immermanis,17,EE30,Ao Vaida,Mārtiņš Immermanis,Mārtiņš Immermanis,Ao Vaida
+2,TOP16,8,LV33,Voldemars Silins,9,LT422,Arunas Narmontas,Voldemars Silins,Voldemars Silins,Arunas Narmontas
+3,TOP16,4,LT123,Andrius Vasiliauskas,13,LV13,Edgars Krogeris,Andrius Vasiliauskas,Andrius Vasiliauskas,Edgars Krogeris
+4,TOP16,5,LT101,Gustas Valainis,21,LT35,Salvijus Budrys,Gustas Valainis,Gustas Valainis,Salvijus Budrys
+1,TOP8,1,LV48,Mārtiņš Immermanis,8,LV33,Voldemars Silins,Voldemars Silins,Mārtiņš Immermanis,Voldemars Silins
+2,TOP8,4,LT123,Andrius Vasiliauskas,5,LT101,Gustas Valainis,Andrius Vasiliauskas,Andrius Vasiliauskas,Gustas Valainis
+1,TOP4,8,LV33,Voldemars Silins,4,LT123,Andrius Vasiliauskas,Andrius Vasiliauskas,Voldemars Silins,Andrius Vasiliauskas
+9,TOP32,2,EE28,Graig Merillo,,,,Graig Merillo,Graig Merillo,
+10,TOP32,15,CH100,Abdul-Karim Jahan,18,LT13,Oskaras Juodis,Oskaras Juodis,Abdul-Karim Jahan,Oskaras Juodis
+11,TOP32,7,LV16,Alvis Ledskalniņš,26,LT10,Sandra Janušauskaitė,Alvis Ledskalniņš,Alvis Ledskalniņš,Sandra Janušauskaitė
+12,TOP32,10,EE35,Karel Piiroja,23,LT517,Augustinas Jankevičius,Karel Piiroja,Karel Piiroja,Augustinas Jankevičius
+13,TOP32,3,LV27,Daniels Baumanis,,,,Daniels Baumanis,Daniels Baumanis,
+14,TOP32,14,EE55,Siim Oskar Hääl,19,LT27,Karolis Kolosovas,Siim Oskar Hääl,Siim Oskar Hääl,Karolis Kolosovas
+15,TOP32,6,LV85,Rolands Bērziņš,27,LT111,Andrius Čibirka,Rolands Bērziņš,Rolands Bērziņš,Andrius Čibirka
+16,TOP32,11,850,Michal Reichert,22,PL46,Dominik Kur,Dominik Kur,Michal Reichert,Dominik Kur
+5,TOP16,2,EE28,Graig Merillo,18,LT13,Oskaras Juodis,Oskaras Juodis,Graig Merillo,Oskaras Juodis
+6,TOP16,7,LV16,Alvis Ledskalniņš,10,EE35,Karel Piiroja,Karel Piiroja,Alvis Ledskalniņš,Karel Piiroja
+7,TOP16,3,LV27,Daniels Baumanis,14,EE55,Siim Oskar Hääl,Siim Oskar Hääl,Daniels Baumanis,Siim Oskar Hääl
+8,TOP16,6,LV85,Rolands Bērziņš,22,PL46,Dominik Kur,Rolands Bērziņš,Rolands Bērziņš,Dominik Kur
+3,TOP8,18,LT13,Oskaras Juodis,10,EE35,Karel Piiroja,Oskaras Juodis,Oskaras Juodis,Karel Piiroja
+4,TOP8,14,EE55,Siim Oskar Hääl,6,LV85,Rolands Bērziņš,Siim Oskar Hääl,Siim Oskar Hääl,Rolands Bērziņš
+2,TOP4,18,LT13,Oskaras Juodis,14,EE55,Siim Oskar Hääl,Siim Oskar Hääl,Oskaras Juodis,Siim Oskar Hääl
+1,FINAL,4,LT123,Andrius Vasiliauskas,14,EE55,Siim Oskar Hääl,Siim Oskar Hääl,Andrius Vasiliauskas,Siim Oskar Hääl
+1,THIRD,8,LV33,Voldemars Silins,18,LT13,Oskaras Juodis,Voldemars Silins,Voldemars Silins,Oskaras Juodis

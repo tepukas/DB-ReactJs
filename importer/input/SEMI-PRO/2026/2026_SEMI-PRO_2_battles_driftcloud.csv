@@ -1,0 +1,33 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,#31,Emilis Valeika,32,#,BYERUN,Emilis Valeika,E. Valeika,BYERUN
+2,TOP32,16,#16,Jevgenij Melichov,17,#36,Edvinas Labutis,Edvinas Labutis,J. Melichov,E. Labutis
+3,TOP32,8,#5,Edvinas Balčiūnas,25,#25,Raimondas Žemaitaitis,Edvinas Balčiūnas,E. Balčiūnas,R. Žemaitaitis
+4,TOP32,9,#23,Elvinas Jaruševičius,24,#32,Dovydas Žvinakevičius,Elvinas Jaruševičius,E. Jaruševičius,D. Žvinakevičius
+5,TOP32,4,#4,Kristupas Pakienas,29,#,BYERUN,Kristupas Pakienas,K. Pakienas,BYERUN
+6,TOP32,13,#10,Domantas Činskis,20,#34,Audrius Kasparas,Audrius Kasparas,D. Činskis,A. Kasparas
+7,TOP32,5,#6,Saimonas Čyvas,28,#7,Laimonas Laukys,Saimonas Čyvas,S. Čyvas,L. Laukys
+8,TOP32,12,#26,Deimante Radzeviciute,21,#30,Rapolas Čirba,Deimante Radzeviciute,D. Radzeviciute,R. Čirba
+9,TOP32,2,#19,Nedas Bielevičius,31,#,BYERUN,Nedas Bielevičius,N. Bielevičius,BYERUN
+10,TOP32,15,#20,Andrius Mikulskis,18,#11,Vitalijus Laurinavičius,Vitalijus Laurinavičius,A. Mikulskis,V. Laurinavičius
+11,TOP32,7,#3,Lukas Banevičius,26,#13,Vykintas Punys,Lukas Banevičius,L. Banevičius,V. Punys
+12,TOP32,10,#14,Ignas Urbanovičius,23,#1,Tautvydas Milys,Tautvydas Milys,I. Urbanovičius,T. Milys
+13,TOP32,3,#2,Paulius Danilevicius,30,#,BYERUN,Paulius Danilevicius,P. Danilevicius,BYERUN
+14,TOP32,14,#12,Rimvydas Narauskas,19,#15,Andrius Surplys,Andrius Surplys,R. Narauskas,A. Surplys
+15,TOP32,6,#33,Vygantas Rimkus,27,#22,Mantas Augustinas,Vygantas Rimkus,V. Rimkus,M. Augustinas
+16,TOP32,11,#27,Kasparas Mikenas,22,#18,Mindaugas Jankauskas,Mindaugas Jankauskas,K. Mikenas,M. Jankauskas
+17,TOP16,1,#31,Emilis Valeika,17,#36,Edvinas Labutis,Emilis Valeika,E. Valeika,E. Labutis
+18,TOP16,8,#5,Edvinas Balčiūnas,9,#23,Elvinas Jaruševičius,Edvinas Balčiūnas,E. Balčiūnas,E. Jaruševičius
+19,TOP16,4,#4,Kristupas Pakienas,20,#34,Audrius Kasparas,Kristupas Pakienas,K. Pakienas,A. Kasparas
+20,TOP16,5,#6,Saimonas Čyvas,12,#26,Deimante Radzeviciute,Saimonas Čyvas,S. Čyvas,D. Radzeviciute
+21,TOP16,2,#19,Nedas Bielevičius,18,#11,Vitalijus Laurinavičius,Vitalijus Laurinavičius,N. Bielevičius,V. Laurinavičius
+22,TOP16,7,#3,Lukas Banevičius,23,#1,Tautvydas Milys,Lukas Banevičius,L. Banevičius,T. Milys
+23,TOP16,3,#2,Paulius Danilevicius,19,#15,Andrius Surplys,Paulius Danilevicius,P. Danilevicius,A. Surplys
+24,TOP16,6,#33,Vygantas Rimkus,22,#18,Mindaugas Jankauskas,Vygantas Rimkus,V. Rimkus,M. Jankauskas
+25,TOP8,1,#31,Emilis Valeika,8,#5,Edvinas Balčiūnas,Emilis Valeika,E. Valeika,E. Balčiūnas
+26,TOP8,4,#4,Kristupas Pakienas,5,#6,Saimonas Čyvas,Saimonas Čyvas,K. Pakienas,S. Čyvas
+27,TOP8,7,#3,Lukas Banevičius,18,#11,Vitalijus Laurinavičius,Vitalijus Laurinavičius,L. Banevičius,V. Laurinavičius
+28,TOP8,3,#2,Paulius Danilevicius,6,#33,Vygantas Rimkus,Vygantas Rimkus,P. Danilevicius,V. Rimkus
+29,TOP4,1,#31,Emilis Valeika,5,#6,Saimonas Čyvas,Emilis Valeika,E. Valeika,S. Čyvas
+30,TOP4,6,#33,Vygantas Rimkus,18,#11,Vitalijus Laurinavičius,Vitalijus Laurinavičius,V. Rimkus,V. Laurinavičius
+31,THIRD,5,#6,Saimonas Čyvas,6,#33,Vygantas Rimkus,Saimonas Čyvas,S. Čyvas,V. Rimkus
+32,FINAL,1,#31,Emilis Valeika,18,#11,Vitalijus Laurinavičius,Emilis Valeika,E. Valeika,V. Laurinavičius

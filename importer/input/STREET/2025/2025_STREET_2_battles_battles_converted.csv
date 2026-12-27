@@ -1,0 +1,31 @@
+﻿match_id,round,seed1,start_no1,driver1,seed2,start_no2,driver2,winner,display_name1,display_name2
+1,TOP32,1,61,Mantas Antanavicius,32,58,Edgaras Doveika,Edgaras Doveika,Mantas Antanavicius,Edgaras Doveika
+2,TOP32,16,22,Paulius Jonytis,17,28,Nerijus Kilčiauskas,Nerijus Kilčiauskas,Paulius Jonytis,Nerijus Kilčiauskas
+3,TOP32,9,30,Justas Jonuška,24,13,Rapolas Čirba,Rapolas Čirba,Justas Jonuška,Rapolas Čirba
+4,TOP32,8,24,Edvinas Labutis,25,65,Danielius Parangauskas,Edvinas Labutis,Edvinas Labutis,Danielius Parangauskas
+5,TOP32,4,48,Tautvydas Milys,29,17,Mantas Sutula,Mantas Sutula,Tautvydas Milys,Mantas Sutula
+6,TOP32,13,10,Gytis Vizgirda,20,42,Domantas Baltrušaitis,Domantas Baltrušaitis,Gytis Vizgirda,Domantas Baltrušaitis
+7,TOP32,5,6,Vytautas Šimėnas,28,52,Jevgenij Melichov,Jevgenij Melichov,Vytautas Šimėnas,Jevgenij Melichov
+8,TOP32,12,23,Benas Jonutis,21,33,Remigijus Pavydis,Remigijus Pavydis,Benas Jonutis,Remigijus Pavydis
+1,TOP16,17,28,Nerijus Kilčiauskas,32,58,Edgaras Doveika,Nerijus Kilčiauskas,Nerijus Kilčiauskas,Edgaras Doveika
+2,TOP16,8,24,Edvinas Labutis,24,13,Rapolas Čirba,Rapolas Čirba,Edvinas Labutis,Rapolas Čirba
+3,TOP16,20,42,Domantas Baltrušaitis,29,17,Mantas Sutula,Domantas Baltrušaitis,Domantas Baltrušaitis,Mantas Sutula
+4,TOP16,21,33,Remigijus Pavydis,28,52,Jevgenij Melichov,Jevgenij Melichov,Remigijus Pavydis,Jevgenij Melichov
+1,TOP8,17,28,Nerijus Kilčiauskas,24,13,Rapolas Čirba,Rapolas Čirba,Nerijus Kilčiauskas,Rapolas Čirba
+2,TOP8,20,42,Domantas Baltrušaitis,28,52,Jevgenij Melichov,Domantas Baltrušaitis,Domantas Baltrušaitis,Jevgenij Melichov
+1,TOP4,20,42,Domantas Baltrušaitis,24,13,Rapolas Čirba,,Domantas Baltrušaitis,Rapolas Čirba
+9,TOP32,15,12,Kastytis Alekna,18,31,Martynas Mačiulis,Martynas Mačiulis,Kastytis Alekna,Martynas Mačiulis
+10,TOP32,2,50,Jonas Akelaitis,31,18,Justas Paulaitis,Jonas Akelaitis,Jonas Akelaitis,Justas Paulaitis
+11,TOP32,7,43,Vitas Žalandauskas,26,37,Tadas Stašelis,Vitas Žalandauskas,Vitas Žalandauskas,Tadas Stašelis
+12,TOP32,10,40,Audrius Kasparas,23,1,Saimonas Čyvas,Saimonas Čyvas,Audrius Kasparas,Saimonas Čyvas
+13,TOP32,14,55,Lukas Kundrotas,19,56,Mindaugas Jurkus,Lukas Kundrotas,Lukas Kundrotas,Mindaugas Jurkus
+14,TOP32,3,60,Rasmuntas Antanavicius,30,47,Kristupas Pakienas,Kristupas Pakienas,Rasmuntas Antanavicius,Kristupas Pakienas
+15,TOP32,6,57,Geraldas Čelyševas,27,44,Nojus Žigas,Geraldas Čelyševas,Geraldas Čelyševas,Nojus Žigas
+16,TOP32,11,39,Žygimantas Buožius,22,36,Lukas Šakalys,Žygimantas Buožius,Žygimantas Buožius,Lukas Šakalys
+5,TOP16,2,50,Jonas Akelaitis,18,31,Martynas Mačiulis,Martynas Mačiulis,Jonas Akelaitis,Martynas Mačiulis
+6,TOP16,7,43,Vitas Žalandauskas,23,1,Saimonas Čyvas,Vitas Žalandauskas,Vitas Žalandauskas,Saimonas Čyvas
+7,TOP16,14,55,Lukas Kundrotas,30,47,Kristupas Pakienas,Lukas Kundrotas,Lukas Kundrotas,Kristupas Pakienas
+8,TOP16,6,57,Geraldas Čelyševas,11,39,Žygimantas Buožius,Žygimantas Buožius,Geraldas Čelyševas,Žygimantas Buožius
+3,TOP8,7,43,Vitas Žalandauskas,18,31,Martynas Mačiulis,Vitas Žalandauskas,Vitas Žalandauskas,Martynas Mačiulis
+4,TOP8,11,39,Žygimantas Buožius,14,55,Lukas Kundrotas,Lukas Kundrotas,Žygimantas Buožius,Lukas Kundrotas
+2,TOP4,7,43,Vitas Žalandauskas,14,55,Lukas Kundrotas,,Vitas Žalandauskas,Lukas Kundrotas
