@@ -15,7 +15,12 @@ report = []
 
 # Vairuotojo vardo suvienodinimas
 def driver_key(value):
-    return ''.join(c for c in key(value) if c.isalpha())
+    k = ''.join(c for c in key(value) if c.isalpha())
+
+    if k == 'simonasvilcinkas':
+        return 'simonasvilcinskas'
+
+    return k
 
 
 def get_id(items, value):
@@ -23,6 +28,9 @@ def get_id(items, value):
         return None
 
     k = driver_key(value) if items is drivers else clean(value).casefold()
+
+    if items is drivers and k == 'simonasvilcinskas':
+        value = 'Simonas Vilčinskas'
 
     if k not in items:
         items[k] = (len(items) + 1, clean(value))
