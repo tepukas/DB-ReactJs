@@ -1,0 +1,299 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #eef1f5;
+    color: #172231;
+}
+
+header {
+    background: #172231;
+    color: white;
+}
+
+.header-inner {
+    max-width: 1500px;
+    margin: auto;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+}
+
+h1, h2, h3 {
+    margin: 0 0 14px;
+}
+
+header h1 {
+    margin-bottom: 5px;
+}
+
+header p {
+    margin: 0;
+    color: #d3dae4;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 220px minmax(0, 1fr);
+    gap: 20px;
+    max-width: 1500px;
+    margin: 20px auto;
+    padding: 0 20px;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    align-self: start;
+    padding: 10px;
+    background: white;
+    border-radius: 8px;
+}
+
+nav button {
+    text-align: left;
+    background: transparent;
+    color: #172231;
+    padding: 12px;
+}
+
+nav button:hover, nav button.active {
+    background: #dfebf8;
+    color: #174e90;
+}
+
+.content {
+    min-width: 0;
+}
+
+.panel {
+    padding: 22px;
+    background: white;
+    border-radius: 8px;
+    border: 1px solid #dce2e9;
+}
+
+button, input, select {
+    font: inherit;
+}
+
+button {
+    border: 0;
+    border-radius: 5px;
+    background: #175ba6;
+    color: white;
+    padding: 10px 14px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #114780;
+}
+
+button:disabled {
+    opacity: .6;
+    cursor: not-allowed;
+}
+
+button.secondary {
+    background: #e6ecf3;
+    color: #172231;
+}
+
+button.danger {
+    background: #b52e39;
+}
+
+button.link {
+    background: none;
+    color: #145da4;
+    padding: 0;
+    text-align: left;
+}
+
+button.link:hover {
+    text-decoration: underline;
+}
+
+label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+input, select {
+    width: 100%;
+    max-width: 100%;
+    padding: 10px;
+    border: 1px solid #c6d0dc;
+    border-radius: 5px;
+    background: white;
+    color: #172231;
+}
+
+.filters, .driver-form {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: end;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.filters label {
+    flex: 1;
+    min-width: 120px;
+}
+
+.driver-form label {
+    flex: 1;
+    min-width: 200px;
+}
+
+.auth {
+    max-width: 420px;
+}
+
+.auth form {
+    display: grid;
+    gap: 16px;
+}
+
+.auth > .link {
+    margin-top: 18px;
+}
+
+.table-scroll, .bracket-scroll {
+    overflow-x: auto;
+    margin: 14px 0;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: left;
+}
+
+th, td {
+    padding: 11px 12px;
+    border-bottom: 1px solid #e4e9ef;
+    white-space: nowrap;
+}
+
+th {
+    background: #edf2f7;
+}
+
+tbody tr:hover {
+    background: #f4f8fc;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.error, .success {
+    padding: 12px;
+    border-radius: 5px;
+}
+
+.error {
+    color: #a1202d;
+    background: #ffeaed;
+}
+
+.success {
+    color: #17613c;
+    background: #e3f7ea;
+}
+
+.muted {
+    color: #677586;
+    font-size: 13px;
+}
+
+.bracket-scroll {
+    padding: 12px;
+    background: #f5f7fa;
+    border: 1px solid #dce2e9;
+    border-radius: 6px;
+}
+
+.bracket-head {
+    display: flex;
+    font-weight: bold;
+    color: #34516e;
+    margin-bottom: 10px;
+}
+
+.bracket {
+    position: relative;
+}
+
+.bracket svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.match {
+    position: absolute;
+    height: 66px;
+    padding: 4px 8px;
+    border: 1px solid #c6d0dc;
+    border-radius: 5px;
+    background: white;
+    font-size: 13px;
+}
+
+.match small {
+    color: #677586;
+}
+
+.match div {
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    line-height: 20px;
+}
+
+.match .winner {
+    color: #17613c;
+    background: #e3f7ea;
+    font-weight: bold;
+}
+
+.empty-round {
+    position: absolute;
+    color: #677586;
+}
+
+@media (max-width: 800px) {
+    .layout {
+        grid-template-columns: 1fr;
+        padding: 0 12px;
+    }
+
+    nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    nav button {
+        font-size: 13px;
+        padding: 8px;
+    }
+
+    .panel {
+        padding: 16px;
+    }
+}

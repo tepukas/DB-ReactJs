@@ -2,12 +2,22 @@ from contextlib import closing
 from datetime import date
 from decimal import Decimal
 import os
+import secrets
 
 import pyodbc
 from flask import Flask, jsonify
 
+if __package__:
+    from .accounts import create_accounts
+else:
+    from accounts import create_accounts
+
+
 app = Flask(__name__)
 app.json.ensure_ascii = False
+app.secret_key = os.getenv('DRIFT_SECRET_KEY') or secrets.token_hex(32)
+app.config['SESSION_COOKIE_SAMESITE'] = 'Strict'
+app.config['SESSION_COOKIE_HTTPONLY'] = True
 
 server = os.getenv('DRIFT_DB_SERVER', 'lpc:localhost')
 
@@ -56,6 +66,9 @@ def query(sql, *params):
             dict(zip(columns, map(convert, row)))
             for row in cursor.fetchall()
         ]
+
+
+app.register_blueprint(create_accounts(query, connection_string))
 
 
 @app.get('/api/health')
@@ -111,9 +124,33 @@ def stage_drivers(year, league, stage):
 
 @app.get('/api/stage/<int:year>/<league>/<int:stage>/battles')
 def battles(year, league, stage):
-    return jsonify(query(
+    rows = query(
         'EXEC dbo.GetStageBattles ?, ?, ?', year, league, stage
-    ))
+    )
+
+    ids = query(
+        '''
+        SELECT b.round_name, b.match_number,
+               b.first_driver_id, b.second_driver_id, b.winner_driver_id
+        FROM Battles b
+                 JOIN Stages s ON s.stage_id = b.stage_id
+        WHERE s.season_year = ?
+          AND s.league_code = ?
+          AND s.stage_number = ?
+        ''',
+        year, league, stage
+    )
+
+    matches = {
+        (row['round_name'], row['match_number']): row
+        for row in ids
+    }
+
+    for row in rows:
+        key = (row['round_name'], row['match_number'])
+        row.update(matches.get(key, {}))
+
+    return jsonify(rows)
 
 
 @app.get('/api/participation/<int:year>')
@@ -161,7 +198,7 @@ def calculated_season(year, league):
 @app.errorhandler(pyodbc.Error)
 def database_error(error):
     app.logger.error(error)
-    return jsonify({'error': 'Nepavyko gauti duomenų'}), 500
+    return jsonify({'error': 'Nepavyko atlikti duomenų operacijos'}), 500
 
 
 if __name__ == '__main__':

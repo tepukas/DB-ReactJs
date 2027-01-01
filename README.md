@@ -1,6 +1,8 @@
 # DriftLT
 
-Lietuvos drifto varžybų rezultatų sistema
+Lietuvos drifto čempionato rezultatų informacinė sistema
+
+Sistemoje pateikiami 2020–2026 metų STREET, SEMI-PRO ir PRO lygų rezultatai
 
 ## Technologijos
 
@@ -8,20 +10,50 @@ Lietuvos drifto varžybų rezultatų sistema
 - Python
 - Flask
 - pyodbc
+- React
+- Vite
+
+## Funkcionalumas
+
+- Sezonų ir etapų rezultatų peržiūra
+- Rezultatų filtravimas pagal sezoną, lygą ir etapą
+- Trijų geriausių sezono vairuotojų peržiūra
+- Kvalifikacijos ir porinių važiavimų rezultatai
+- Porinių važiavimų medis
+- Vairuotojų dalyvavimo istorija
+- Dalyvių ir etapų pergalių statistika
+- Etapo ir sezono taškų skaičiavimas
+- Naudotojų registracija ir prisijungimas
+- Vairuotojų pridėjimas, redagavimas ir šalinimas
 
 ## Duomenų bazės sukūrimas
 
-1. SQL Server įvykdyti database/schema.sql
-2. SQL Server įvykdyti database/data.sql
-3. SQL Server įvykdyti database/queries.sql
+SQL Server aplinkoje iš eilės įvykdyti:
+
+1. database/schema.sql
+2. database/data.sql
+3. database/queries.sql
+4. database/users.sql
 
 ## Duomenų importavimas
 
-1. LASF dokumentus įkelti į importer/input katalogą
+1. Rezultatų dokumentus įkelti į importer/input katalogą
 2. Dokumentų informaciją nurodyti sources.csv faile
-3. Įdiegti bibliotekas pagal requirements.txt
-4. Paleisti importer/import_data.py
-5. Sugeneruotą data.sql įvykdyti tuščioje duomenų bazėje
+3. Įdiegti bibliotekas
+
+```bash
+py -m pip install -r importer/requirements.txt
+```
+
+4. Paleisti importavimo programą
+
+```bash
+py importer/import_data.py
+```
+
+5. Sugeneruotą data.sql failą įvykdyti duomenų bazėje
+
+Pakartotinis importavimas atkuria importuotus varžybų duomenis
 
 ## SQL užklausos
 
@@ -31,18 +63,49 @@ Užklausų vykdymo pavyzdžiai pateikti database/test_queries.sql faile
 
 ## Backend paleidimas
 
+```bash
 py -m pip install -r backend/requirements.txt
-
 py backend/app.py
+```
 
 API adresas: http://127.0.0.1:5000/api/health
 
 Naudojamas vietinis SQL Server su Windows autentifikacija
 ir Shared Memory prisijungimu
 
-## Duomenų šaltinis
+## Frontend paleidimas
 
-https://www.lasf.lt/lt/sportas/driftas
+```bash
+cd frontend
+npm install
+npm run dev
+```
+
+Programos adresas: http://127.0.0.1:5173
+
+Frontend paruošimas:
+
+```bash
+npm run build
+```
+
+## Naudotojai
+
+Rezultatų peržiūra prieinama neprisijungus
+
+Prisijungę naudotojai gali pridėti, redaguoti ir šalinti vairuotojus
+
+Vairuotojai, turintys varžybų rezultatų, negali būti pašalinti
+
+Slaptažodžiai duomenų bazėje saugomi kaip maišos reikšmės
+
+Autentifikacijai naudojamos Flask sesijos
+
+## Duomenų šaltiniai
+
+https://www.lasf.lt/lt/driftas
+
+https://www.senas.lasf.lt/lt/driftas/rezultatai/
 
 Trūkstami duomenys saugomi kaip NULL
 
