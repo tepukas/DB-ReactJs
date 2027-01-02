@@ -56,7 +56,7 @@ function Results({ view, path, bracket, onHistory }) {
                                placeholder="Ieškoti rezultatų" />
                     </label>
 
-                    <p className="muted">Įrašų: {filtered.length}</p>
+                    <p className="muted">Įrašų: {filtered.length} · Brūkšnys – trūksta duomenų arba reikšmė netaikoma</p>
 
                     <div className="table-scroll">
                         <table>
@@ -262,6 +262,9 @@ export default function App() {
                                 </p>
                             ) : filters.loading || stages.loading || drivers.loading ? (
                                 <p>Kraunama</p>
+                            ) : (needs.includes('stage') && !stageOptions.length) ||
+                                (needs.includes('driver') && !driverOptions.length) ? (
+                                <p>Nėra duomenų</p>
                             ) : (
                                 <Results key={page}
                                          view={view}

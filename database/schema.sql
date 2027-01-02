@@ -31,12 +31,14 @@ CREATE TABLE Stages (
                         stage_id INT PRIMARY KEY,
                         season_year SMALLINT NOT NULL REFERENCES Seasons(season_year),
                         league_code VARCHAR(10) NOT NULL REFERENCES Leagues(league_code),
-                        stage_number INT NOT NULL,
+                        stage_number INT NOT NULL CONSTRAINT CK_Stages_Number CHECK (stage_number > 0),
                         start_date DATE,
                         end_date DATE,
                         location NVARCHAR(150),
                         organizer_id INT REFERENCES Organizers(organizer_id),
                         source_url NVARCHAR(500),
+                        metadata_source_url NVARCHAR(500),
+                        CONSTRAINT CK_Stages_Dates CHECK (end_date IS NULL OR start_date IS NULL OR end_date >= start_date),
                         UNIQUE (season_year, league_code, stage_number)
 );
 
@@ -56,14 +58,20 @@ CREATE TABLE StageResults (
                               battle_points DECIMAL(10,2),
                               stage_position INT,
                               published_stage_points DECIMAL(10,2),
+                              season_stage_points DECIMAL(10,2),
+                              season_stage_position INT,
+                              annual_source_url NVARCHAR(500),
+                              calculated_qualification_position INT,
                               source_url NVARCHAR(500),
+                              CONSTRAINT CK_StageResults_BattlePositions
+                                  CHECK (battle_position_from > 0 AND battle_position_to >= battle_position_from),
                               PRIMARY KEY (stage_id, driver_id)
 );
 
 CREATE TABLE Battles (
                          stage_id INT NOT NULL REFERENCES Stages(stage_id),
                          round_name VARCHAR(10) NOT NULL,
-                         match_number INT NOT NULL,
+                         match_number INT NOT NULL CONSTRAINT CK_Battles_Number CHECK (match_number > 0),
                          first_driver_id INT NOT NULL,
                          second_driver_id INT,
                          winner_driver_id INT,

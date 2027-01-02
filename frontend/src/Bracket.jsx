@@ -16,7 +16,6 @@ export default function Bracket({ battles }) {
     if (!battles.length) return null
 
     const rounds = roundNames.filter(round =>
-        !['TOP48', 'THIRD'].includes(round) ||
         battles.some(battle => battle.round_name === round)
     ).map(round => ({
         name: round,
@@ -41,25 +40,31 @@ export default function Bracket({ battles }) {
     const lines = []
 
     for (let i = 0; i < rounds.length - 1; i++) {
-        if (rounds[i + 1].name === 'THIRD') continue
-
         for (const match of positions[i]) {
             if (match.winner_driver_id == null) continue
+            const round = rounds[i].name
+            const nextRound = roundNames[roundNames.indexOf(round) + 1]
+            const destinations = [[nextRound, match.winner_driver_id]]
+            if (round === 'TOP4') {
+                destinations.push(['THIRD', match.winner_driver_id === match.first_driver_id
+                    ? match.second_driver_id : match.first_driver_id])
+            }
+            if (round === 'FINAL') continue
 
-            const next = positions[i + 1].filter(item =>
-                item.first_driver_id === match.winner_driver_id ||
-                item.second_driver_id === match.winner_driver_id
-            )
+            for (const [destination, driver] of destinations) {
+                if (driver == null) continue
+                const nextColumn = rounds.findIndex(item => item.name === destination)
+                if (nextColumn === -1) continue
+                const next = positions[nextColumn].filter(item =>
+                    item.first_driver_id === driver || item.second_driver_id === driver
+                )
+                if (next.length !== 1) continue
 
-            if (next.length !== 1) continue
-
-            const x1 = match.x + cardWidth
-            const x2 = next[0].x
-            const middle = (x1 + x2) / 2
-
-            lines.push(
-                `M ${x1} ${match.y} H ${middle} V ${next[0].y} H ${x2}`
-            )
+                const x1 = match.x + cardWidth
+                const x2 = next[0].x
+                const middle = x2 - (columnWidth - cardWidth) / 2
+                lines.push(`M ${x1} ${match.y} H ${middle} V ${next[0].y} H ${x2}`)
+            }
         }
     }
 
@@ -106,21 +111,12 @@ export default function Bracket({ battles }) {
                             match.winner_driver_id === match.second_driver_id
                                 ? 'winner' : ''
                         } title={match.second_driver || ''}>
-                            {match.second_driver || 'Nėra varžovo'}
+                            {match.second_driver ?? (match.winner_driver_id === match.first_driver_id
+                                ? 'Nėra varžovo' : 'Varžovas nepaskelbtas')}
                         </div>
                     </div>
                 ))}
 
-                {rounds.map((round, index) => !round.matches.length && (
-                    <p key={round.name}
-                       className="empty-round"
-                       style={{
-                           left: index * columnWidth,
-                           top: height / 2 - 20
-                       }}>
-                        Nėra duomenų
-                    </p>
-                ))}
             </div>
         </div>
     )

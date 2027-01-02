@@ -7,3 +7,5 @@ venv/
 node_modules/
 dist/
 .env
+/importer/import_report.csv
+/importer/file_check.csv

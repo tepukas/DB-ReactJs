@@ -20,6 +20,7 @@ app.config['SESSION_COOKIE_SAMESITE'] = 'Strict'
 app.config['SESSION_COOKIE_HTTPONLY'] = True
 
 server = os.getenv('DRIFT_DB_SERVER', 'lpc:localhost')
+database = os.getenv('DRIFT_DB_NAME', 'DriftLT')
 
 drivers = pyodbc.drivers()
 
@@ -36,7 +37,7 @@ if driver is None:
 connection_string = (
     f'DRIVER={{{driver}}};'
     f'SERVER={server};'
-    'DATABASE=DriftLT;'
+    f'DATABASE={database};'
     'Trusted_Connection=yes;'
     'Encrypt=yes;'
     'TrustServerCertificate=yes;'
@@ -92,9 +93,20 @@ def filters():
 def stages(year, league):
     return jsonify(query(
         '''
-        SELECT stage_id, stage_number, start_date, end_date, location
-        FROM Stages
-        WHERE season_year = ? AND league_code = ?
+        SELECT s.stage_id, s.stage_number, s.start_date, s.end_date, s.location,
+               o.organizer_name,
+               CASE
+                   WHEN EXISTS (SELECT 1 FROM StageResults r
+                                WHERE r.stage_id = s.stage_id AND r.source_url IS NOT NULL)
+                       THEN N'Yra etapo protokolų duomenų'
+                   WHEN EXISTS (SELECT 1 FROM StageResults r
+                                WHERE r.stage_id = s.stage_id AND r.annual_source_url IS NOT NULL)
+                       THEN N'Tik metinės suvestinės duomenys'
+                   ELSE N'Etapo įvykimas nepatvirtintas'
+               END AS result_status
+        FROM Stages s
+        LEFT JOIN Organizers o ON o.organizer_id = s.organizer_id
+        WHERE s.season_year = ? AND s.league_code = ?
         ORDER BY stage_number
         ''',
         year, league
@@ -124,33 +136,9 @@ def stage_drivers(year, league, stage):
 
 @app.get('/api/stage/<int:year>/<league>/<int:stage>/battles')
 def battles(year, league, stage):
-    rows = query(
+    return jsonify(query(
         'EXEC dbo.GetStageBattles ?, ?, ?', year, league, stage
-    )
-
-    ids = query(
-        '''
-        SELECT b.round_name, b.match_number,
-               b.first_driver_id, b.second_driver_id, b.winner_driver_id
-        FROM Battles b
-                 JOIN Stages s ON s.stage_id = b.stage_id
-        WHERE s.season_year = ?
-          AND s.league_code = ?
-          AND s.stage_number = ?
-        ''',
-        year, league, stage
-    )
-
-    matches = {
-        (row['round_name'], row['match_number']): row
-        for row in ids
-    }
-
-    for row in rows:
-        key = (row['round_name'], row['match_number'])
-        row.update(matches.get(key, {}))
-
-    return jsonify(rows)
+    ))
 
 
 @app.get('/api/participation/<int:year>')

@@ -272,11 +272,6 @@ tbody tr:hover {
     font-weight: bold;
 }
 
-.empty-round {
-    position: absolute;
-    color: #677586;
-}
-
 @media (max-width: 800px) {
     .layout {
         grid-template-columns: 1fr;

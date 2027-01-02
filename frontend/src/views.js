@@ -7,7 +7,9 @@ const seasonPosition = ['season_position', 'Vieta']
 const points = ['published_points', 'Oficialūs taškai']
 const qualification = ['qualification_position', 'Kvalifikacijos vieta']
 const stagePosition = ['stage_position', 'Etapo vieta']
-const stagePoints = ['published_stage_points', 'Oficialūs etapo taškai']
+const stagePoints = ['published_stage_points', 'Etapo protokolo taškai']
+const annualStagePoints = ['season_stage_points', 'Metinės įskaitos etapo taškai']
+const annualStagePosition = ['season_stage_position', 'Metinės įskaitos etapo vieta']
 
 export const views = {
     season: {
@@ -29,7 +31,9 @@ export const views = {
         columns: [
             stage, location,
             ['start_date', 'Pradžia'],
-            ['end_date', 'Pabaiga']
+            ['end_date', 'Pabaiga'],
+            ['organizer_name', 'Organizatorius'],
+            ['result_status', 'Rezultatų būsena']
         ]
     },
     stageDrivers: {
@@ -40,13 +44,14 @@ export const views = {
             name, team, ['start_number', 'Numeris'],
             ['qualification_run1', '1 važiavimas'],
             ['qualification_run2', '2 važiavimas'],
-            ['published_best_score', 'Geriausias įvertinimas'],
+            ['best_score', 'Geriausias įvertinimas'],
             qualification,
+            ['calculated_qualification_position', 'Apsk. kvalifikacijos vieta'],
             ['qualification_points', 'Kvalifikacijos taškai'],
             ['battle_position_from', 'Dvikovų vieta nuo'],
             ['battle_position_to', 'Dvikovų vieta iki'],
             ['battle_points', 'Dvikovų taškai'],
-            stagePosition, stagePoints
+            stagePosition, stagePoints, annualStagePosition, annualStagePoints
         ]
     },
     battles: {
@@ -89,7 +94,7 @@ export const views = {
         path: f => `/drivers/${f.driver}`,
         columns: [
             name, ['season_year', 'Sezonas'], league, stage,
-            location, team, qualification, stagePosition, stagePoints
+            location, team, qualification, stagePosition, stagePoints, annualStagePosition, annualStagePoints
         ]
     },
     calculatedStage: {
@@ -98,11 +103,12 @@ export const views = {
         path: f => `/stage/${f.year}/${f.league}/${f.stage}/points`,
         columns: [
             name, qualification,
+            ['calculated_qualification_position', 'Apsk. kvalifikacijos vieta'],
             ['battle_position_from', 'Dvikovų vieta'],
             ['calculated_qualification_points', 'Apsk. kvalifikacijos taškai'],
             ['calculated_battle_points', 'Apsk. dvikovų taškai'],
             ['calculated_stage_points', 'Apsk. etapo taškai'],
-            stagePoints
+            stagePoints, annualStagePoints, ['difference', 'Skirtumas nuo etapo protokolo']
         ]
     },
     calculatedSeason: {
@@ -112,7 +118,9 @@ export const views = {
         columns: [
             name, ['published_position', 'Oficiali vieta'], points,
             ['calculated_position', 'Apsk. vieta'],
-            ['calculated_points', 'Apsk. taškai']
+            ['calculated_points', 'Apsk. taškai'],
+            ['difference', 'Taškų skirtumas'],
+            ['rank_status', 'Rikiavimo pastaba']
         ]
     }
 }
